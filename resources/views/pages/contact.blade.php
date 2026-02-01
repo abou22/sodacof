@@ -40,7 +40,7 @@
             <div class="info-item">
               <i class="fa fa-envelope"></i>
               <h4>Email professionnel</h4>
-              <a href="mailto:sodacof@yahoo.fr">sodacof@yahoo.fr</a>
+              <a href="mailto:sodacof@yahoo.fr">contact@sodacof.com</a>
             </div>
           </div>
           <div class="col-lg-4">
