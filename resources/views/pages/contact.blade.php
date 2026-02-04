@@ -24,7 +24,7 @@
       <div class="col-lg-12">
         <div id="map">
           <iframe
-            src="https://www.google.com/maps?q=12.37324333190918,-1.5234137773513794&z=17&hl=fr"
+            src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3897.144622472806!2d-1.5259887249335753!3d12.373243287889876!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTLCsDIyJzIzLjciTiAxwrAzMScyNC4zIlc!5e0!3m2!1sfr!2sbf!4v1770201397929!5m2!1sfr!2sbf"
             width="100%"
             height="450px"
             frameborder="0"
